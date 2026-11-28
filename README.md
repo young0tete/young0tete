@@ -33,7 +33,7 @@ Research interests: 3DGS, VLM, VLA, GPU Accelerating and parallelization, Distri
 <!--
 <p><img align="center" src=https://github-readme-stats.vercel.app/api?username=young0tete&show_icons=true&theme=dark/></p>
 -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=young0tete&hide=jupyter%20notebook&layout=compact&theme=tokyonight&exclude_repo=young0tete.github.io)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=young0tete&hide=jupyter%20notebook&layout=compact&theme=tokyonight&exclude_repo=young0tete.github.io&v=2)
 
 <p><img align="center" src="http://mazassumnida.wtf/api/generate_badge?boj=young0tete" /></p>
 
