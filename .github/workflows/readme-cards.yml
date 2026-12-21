@@ -42,7 +42,7 @@ jobs:
           card: top-langs
           options: "username=young0tete&hide=jupyter%20notebook&layout=compact&exclude_repo=young0tete.github.io&disable_animations=true&hide_border=true&bg_color=00000000&title_color=E6EDF3&text_color=8B949E&icon_color=7C9CFF&ring_color=7C9CFF"
           path: profile/top-langs-dark.svg
-          token: ${{ secrets.GRS_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           core_version: "2.3.1"
           fail_on_error: "true"
 
@@ -52,7 +52,7 @@ jobs:
           card: top-langs
           options: "username=young0tete&hide=jupyter%20notebook&layout=compact&exclude_repo=young0tete.github.io&disable_animations=true&hide_border=true&bg_color=00000000&title_color=1F2328&text_color=59636E&icon_color=3D63E0&ring_color=3D63E0"
           path: profile/top-langs-light.svg
-          token: ${{ secrets.GRS_TOKEN }}
+          token: ${{ secrets.GITHUB_TOKEN }}
           core_version: "2.3.1"
           fail_on_error: "true"
 
